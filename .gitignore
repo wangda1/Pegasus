@@ -1,0 +1,14 @@
+# Build artifacts
+/pegasus
+/bin/
+*.exe
+
+# Trajectory output
+.pegasus/
+
+# Local credentials (keep the sample committed one out of history if it holds a real key)
+# deeepseek.auth
+
+# Go
+*.test
+*.out
